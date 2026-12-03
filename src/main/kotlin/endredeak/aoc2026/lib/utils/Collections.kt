@@ -40,7 +40,7 @@ fun <T> cartesianProduct(vararg lists: List<T>): List<List<T>> =
             acc.flatMap { list -> set.map { element -> list + element } }
         }
 
-fun Collection<Number>.product(): Long = this.fold(1L) { acc, i -> acc * i.toLong() }
+fun Collection<Long>.product(): Long = this.fold(1L) { acc, i -> acc * i }
 fun <T> Collection<T>.productOf(selector: (T) -> Long): Long = this.fold(1L) { acc, i -> acc * selector(i) }
 
 fun <A, B> List<A>.pMap(f: suspend (A) -> B): List<B> = runBlocking {

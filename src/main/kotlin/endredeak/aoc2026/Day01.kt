@@ -14,7 +14,9 @@ fun main() {
                 .selector(3)
                 .product()
 
-        part1(82169685) { input.calc(List<Long>::takeLast) }
+        part1(82169685) {
+            input.calc(List<Long>::takeLast)
+        }
 
         part2(201179790) { input.calc(List<Long>::take) }
     }
